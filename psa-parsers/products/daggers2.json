@@ -87,34 +87,6 @@
     "features": "A Compact polymer-framed pistol with integrated compensator, the PSA Dagger - C introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, this Dagger is fed from a supplied PMAG® 15 GL9™ (15-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The Extreme Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster while the slide-integrated compensator helps to reduce muzzle rise and felt recoil. This slide is also finished with a Black Cerakote coating and RMR footprint for compatibility with RMR-style reflex sights. A black cover plate is also included. \n Additional Features:\n Ergonomic Grip Shape\n RMR Pattern Optics Mount\n Extreme Carry Cut™ Compact C-1 Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Co-Witness Sights (These are not night sights)\n  Black Cerakote Slide\n DLC Coated Barrel\n 15rd Magazine (1)\n Pistol Case"
   },
   {
-    "url": "https://palmettostatearmory.com/psa-dagger-compact-9mm-pistol-with-c-1-rmr-compensated-slide-sniper-green.html",
-    "title": "PSA Dagger Compact 9mm Pistol With C-1 RMR Compensated Slide, Sniper Green",
-    "price": 339.99,
-    "original_product_image_url": "https://palmettostatearmory.com/media/catalog/product/cache/7af8331bf1196ca28793bd1e8f6ecc7b/d/g/dg01-51655185372_3725_1_1_.jpg",
-    "product_details": {
-      "model": "Palmetto Dagger Compact C",
-      "caliber": "9mm",
-      "action": "Striker Fired",
-      "overall_length": "7.15\"",
-      "overall_width": "1.28\"",
-      "overall_height": "4.78\" (Without Mag)",
-      "barrel_length": "3.9\"",
-      "barrel_material": "Stainless Steel",
-      "barrel_finish": "DLC Coating",
-      "twist_rate": "SAAMI Spec 1:10",
-      "slide_model": "Compact C-1",
-      "slide_material": "Stainless Steel",
-      "slide_finish": "Sniper Green Cerakote Coating",
-      "frame": "Polymer",
-      "front_sight": "Co-Witness (Not a Night Sight)",
-      "rear_sight": "Co-Witness (Not a Night Sight)",
-      "safety": "Striker Block Safety & Trigger Safety",
-      "magazine": "Comes with One (1) 15rd Magazine",
-      "optics_mount": "RMR Pattern"
-    },
-    "features": "A Compact polymer-framed pistol with integrated compensator, the PSA Dagger - C introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, this Dagger is fed from a supplied PMAG® 15 GL9™ (15-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The Extreme Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster while the slide-integrated compensator helps to reduce muzzle rise and felt recoil. This slide is also finished with a Sniper Green Cerakote coating and RMR footprint for compatibility with RMR-style reflex sights. A black cover plate is also included. \n Additional Features:\n Ergonomic Grip Shape\n RMR Pattern Optics Mount\n Extreme Carry Cut™ Compact C-1 Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Co-Witness Sights (These are not night sights)\n  Sniper Green Cerakote Slide\n DLC Coated Barrel\n 15rd Magazine (1)\n Pistol Case"
-  },
-  {
     "url": "https://palmettostatearmory.com/psa-dagger-compact-9mm-pistol-with-extreme-carry-cuts-black-dlc.html",
     "title": "PSA Dagger Compact 9mm Pistol with Extreme Carry Cuts,  Black",
     "price": 299.99,
@@ -140,6 +112,33 @@
       "magazine": "Comes with One (1) 15rd Magazine"
     },
     "features": "A compact-sized polymer-framed pistol, the Palmetto Dagger with Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 15 GL9™ (15-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The slide is also finished with in Black Cerakote. \n Additional Features:\n Ergonomic Grip Shape\n Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Steel Sights - 3 Dot\n  Black Cerakoted Slide\n DLC Coated Barrel\n 15rd Magazine"
+  },
+  {
+    "url": "https://palmettostatearmory.com/psa-dagger-compact-9mm-pistol-with-extreme-carry-cuts-flat-dark-earth.html",
+    "title": "PSA Dagger Compact 9mm Pistol With Extreme Carry Cuts, Flat Dark Earth",
+    "price": 299.99,
+    "original_product_image_url": "https://palmettostatearmory.com/media/catalog/product/cache/7af8331bf1196ca28793bd1e8f6ecc7b/d/g/dg01-51655128741_51024_1.jpg",
+    "product_details": {
+      "model": "Palmetto Dagger Compact",
+      "caliber": "9mm",
+      "action": "Striker Fired",
+      "weight": "22.4oz (unloaded)",
+      "overall_length": "7.15\"",
+      "overall_width": "1.28\"",
+      "overall_height": "4.78\" (Without Mag)",
+      "barrel_length": "3.9\"",
+      "barrel_material": "Stainless Steel",
+      "barrel_finish": "DLC Coating",
+      "twist_rate": "SAAMI Spec 1:10",
+      "slide_material": "Stainless Steel",
+      "slide_finish": "Cerakote, Flat Dark Earth",
+      "frame": "Polymer, Flat Dark Earth",
+      "front_sight": "Steel - White Dot",
+      "rear_sight": "Steel - White Two Dot",
+      "safety": "Striker Block Safety & Trigger Safety",
+      "magazine": "Comes with One (1) 15rd Magazine"
+    },
+    "features": "A compact-sized polymer-framed pistol, the Palmetto Dagger with Extreme Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 15 GL9™ (15-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Extreme Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. \n Additional Features:\n Ergonomic Grip Shape\n Extreme Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Steel Sights - 3 Dot\n  Flat Dark Earth Cerakote Slide \n Flat Dark Earth Polymer Frame\n DLC Coated Barrel"
   },
   {
     "url": "https://palmettostatearmory.com/psa-dagger-compact-9mm-pistol-with-extreme-carry-cuts-night-sights-black-dlc-2.html",
@@ -229,34 +228,6 @@
     "features": "A compact-sized polymer-framed pistol, the Palmetto Dagger with Extreme Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 15 GL9™ (15-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Extreme Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The slide is also finished with a Cerakote sniper green coating and RMR footprint for compatibility with RMR style reflex sights. A Cover plate is also included. \n Ships in Palmetto State Armory Soft Pistol Case. \n Additional Features:\n Ergonomic Grip Shape\n RMR Pattern Optics Mount\n Extreme Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Co-Witness Sights, Black Serrated Standard Sights (These are not night sights)\n  Sniper Green Cerakote Slide\n DLC Coated Barrel\n 15rd Magazine\n Pistol Case"
   },
   {
-    "url": "https://palmettostatearmory.com/psa-dagger-compact-9mm-pistol-with-extreme-carry-cuts-rmr-slide-black.html",
-    "title": "PSA Dagger Compact 9mm Pistol with Extreme Carry Cuts RMR Slide, Black",
-    "price": 309.99,
-    "original_product_image_url": "https://palmettostatearmory.com/media/catalog/product/cache/7af8331bf1196ca28793bd1e8f6ecc7b/9/1/910132111-1_1.jpg",
-    "product_details": {
-      "model": "Palmetto Dagger Compact",
-      "caliber": "9mm",
-      "action": "Striker Fired",
-      "weight": "22.4oz (unloaded)",
-      "overall_length": "7.15\"",
-      "overall_width": "1.28\"",
-      "overall_height": "4.78\" (Without Mag)",
-      "barrel_length": "3.9\"",
-      "barrel_material": "Stainless Steel",
-      "barrel_finish": "DLC Coating",
-      "twist_rate": "SAAMI Spec 1:10",
-      "slide_material": "Stainless Steel",
-      "slide_finish": "DLC Coating",
-      "frame": "Polymer",
-      "front_sight": "Co-Witness, Black (Not a Night Sight)",
-      "rear_sight": "Co-Witness, Black (Not a Night Sight)",
-      "safety": "Striker Block Safety & Trigger Safety",
-      "magazine": "Comes with One (1) 15rd Magazine",
-      "optics_mount": "RMR Pattern"
-    },
-    "features": "A compact-sized polymer-framed pistol, the Palmetto Dagger with Extreme Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 15 GL9™ (15-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Extreme Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The slide is also finished with a DLC coating and RMR footprint for compatibility with RMR style reflex sights. A Cover plate is also included. \n Ships in Palmetto State Armory Soft Pistol Case. \n Additional Features:\n Ergonomic Grip Shape\n RMR Pattern Optics Mount\n Extreme Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Co-Witness Sights, Black Serrated Standard Sights (These are not night sights)\n  DLC Coated Slide\n DLC Coated Barrel\n 15rd Magazine\n Pistol Case"
-  },
-  {
     "url": "https://palmettostatearmory.com/psa-dagger-compact-9mm-pistol-with-extreme-carry-cuts-rmr-threaded-barrel-with-10-15rd-magazines-pistol-case-flat-dark-earth.html",
     "title": "PSA Dagger Compact 9mm RMR Pistol W/Threaded Barrel, 10 - 15rd Magazines, Flat Dark Earth",
     "price": 439.99,
@@ -326,6 +297,35 @@
       "optics_mount": "RMR Pattern"
     },
     "features": "A compact-sized polymer-framed pistol, the Palmetto Dagger with Extreme Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 15 GL9™ (15-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Extreme Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The slide is also finished with a Sniper Green Cerakote coating and RMR footprint for compatibility with RMR style reflex sights. A black cover plate is also included.\n The milled windows on the left and right sides of the slide create an enhanced look and feel, to the already distinguished design of the PSA Dagger, while also reducing the overall weight of your pistol. \n Ships in Palmetto State Armory Soft Pistol Case. \n Additional Features:\n Ergonomic Grip Shape\n RMR Pattern Optics Mount\n SW1 Window Cuts on Slide\n Extreme Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Co-Witness Sights\n  Sniper Green Cerakoted Slide\n Gold TiN Threaded Barrel\n 15rd Magazine\n Pistol Case"
+  },
+  {
+    "url": "https://palmettostatearmory.com/psa-dagger-compact-9mm-pistol-with-sw1-ecc-rmr-slide-non-threaded-barrel-sniper-green.html",
+    "title": "PSA Dagger Compact 9mm Pistol With SW1 ECC RMR Slide & Non Threaded Barrel, Sniper Green",
+    "price": 319.99,
+    "original_product_image_url": "https://palmettostatearmory.com/media/catalog/product/cache/7af8331bf1196ca28793bd1e8f6ecc7b/d/g/dg01-51655201488_112625_1.jpg",
+    "product_details": {
+      "model": "Palmetto Dagger Compact",
+      "caliber": "9mm",
+      "action": "Striker Fired",
+      "weight": "22.4oz (unloaded)",
+      "overall_length": "7.15\"",
+      "overall_width": "1.28\"",
+      "overall_height": "4.78\" (Without Mag)",
+      "barrel_profile": "Non Threaded",
+      "barrel_length": "3.9\"",
+      "barrel_material": "Stainless Steel",
+      "barrel_finish": "DLC Coating",
+      "twist_rate": "SAAMI Spec 1:10",
+      "slide_material": "Stainless Steel",
+      "slide_finish": "Sniper Green Cerakote",
+      "frame": "Polymer, Sniper Green",
+      "front_sight": "Co-Witness Serrated Sight, Black (Not a Night Sight)",
+      "rear_sight": "Co-Witness Sight, Black (Not a Night Sight)",
+      "safety": "Striker Block Safety & Trigger Safety",
+      "magazine": "Comes with One (1) 15rd Magazine",
+      "optics_mount": "RMR Pattern"
+    },
+    "features": "A compact-sized polymer-framed pistol, the Palmetto Dagger with Extreme Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 15 GL9™ (15-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Extreme Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The slide is also finished with a Sniper Green cerakote finish and RMR footprint for compatibility with RMR style reflex sights. A black cover plate is also included.\n  \n Additional Features:\n Ergonomic Grip Shape\n RMR Pattern Optics Mount\n SW1 Window Cuts on Slide\n Extreme Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Co-Witness Sights\n  Sniper Green Cerakoted Slide\n DLC Coated Barrel\n 15rd Magazine\n Pistol Case"
   },
   {
     "url": "https://palmettostatearmory.com/psa-dagger-compact-9mm-pistol-with-sw1-ecc-rmr-slide-threaded-barrel-sniper-green.html",
@@ -568,6 +568,36 @@
       "optics_mount": "RMR Pattern"
     },
     "features": "A compact-sized polymer-framed pistol, the Palmetto Dagger with Extreme Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 15 GL9™ (15-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Extreme Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The slide is also finished with a Threaded Stainless Barrel, Black Cerakote and RMR footprint for compatibility with RMR style reflex sights. A black cover plate is also included.The milled windows on the left and right sides of the slide create an enhanced look and feel, to the already distinguished design of the PSA Dagger, while also reducing the overall weight of your pistol. \n Ships in Palmetto State Armory Soft Pistol Case. \n Additional Features:\n Ergonomic Grip Shape\n RMR Pattern Optics Mount\n SW1 Window Cuts on Slide\n Extreme Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Co-Witness Sights\n  Black Cerakote Slide\n Stainless PVD Threaded Barrel\n 15rd Magazine\n Pistol Case"
+  },
+  {
+    "url": "https://palmettostatearmory.com/psa-dagger-compact-9mm-pistol-with-sw1-rmr-slide-tin-threaded-barrel-black.html",
+    "title": "PSA Dagger Compact 9mm Pistol With SW1 RMR Slide & TiN Threaded Barrel, Black",
+    "price": 339.99,
+    "original_product_image_url": "https://palmettostatearmory.com/media/catalog/product/cache/7af8331bf1196ca28793bd1e8f6ecc7b/d/g/dg01-51655213419_61026_1_1_.jpg",
+    "product_details": {
+      "model": "Palmetto Dagger Compact",
+      "caliber": "9mm",
+      "action": "Striker Fired",
+      "weight": "22.4oz (unloaded)",
+      "overall_length": "7.65\"",
+      "overall_width": "1.28\"",
+      "overall_height": "4.78\" (Without Mag)",
+      "barrel_profile": "Threaded with Thread Protector",
+      "barrel_length": "4.5\"",
+      "barrel_material": "Stainless Steel",
+      "barrel_finish": "Gold TiN",
+      "thread_pitch": "1/2x28 TPI",
+      "twist_rate": "SAAMI Spec 1:10",
+      "slide_material": "Stainless Steel",
+      "slide_finish": "Black Cerakote",
+      "frame": "Polymer, Black",
+      "front_sight": "Co-Witness Serrated Sight, Black (Not a Night Sight)",
+      "rear_sight": "Co-Witness Sight, Black (Not a Night Sight)",
+      "safety": "Striker Block Safety & Trigger Safety",
+      "magazine": "Comes with One (1) 15rd Magazine",
+      "optics_mount": "RMR Pattern"
+    },
+    "features": "A compact-sized polymer-framed pistol, the Palmetto Dagger with Extreme Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 15 GL9™ (15-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Extreme Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The slide is also finished with a Black cerakote coating and RMR footprint for compatibility with RMR style reflex sights. A black cover plate is also included.\n The PSA Dagger SW1 Slide features optics cut positioned behind the rear sight offering the perfect co-witness sight picture. The milled windows on the left and right sides of the slide create an enhanced look and feel, to the already distinguished design of the PSA Dagger, while also reducing the overall weight of your pistol. \n Ships in Palmetto State Armory Soft Pistol Case. \n Additional Features:\n Ergonomic Grip Shape\n RMR Optics Mount - Rear Sight Forward\n SW1 Window Cuts on Slide\n Extreme Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Co-Witness Sights\n  Black Cerakote Slide\n Black Polymer Frame\n Gold TiN Barrel\n 15rd Magazine\n Pistol Case"
   },
   {
     "url": "https://palmettostatearmory.com/psa-dagger-compact-9mm-pistol-with-sw2-ecc-rmr-slide-gold-tin-threaded-barrel-sniper-green.html",
@@ -971,35 +1001,6 @@
     "features": "A compact-sized polymer-framed pistol, the Palmetto Dagger with Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 15 GL9™ (15-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The slide is also finished with a Sniper Green Cerakote finish and RMR footprint for compatibility with like-style reflex sights. A black cover plate is also included.\n The PSA Dagger SW3 Gatormouth Slide features milled windows on both sides of the slide, as well as a gator mouth-like concave cut to the front of the slide to create an enhanced look and feel, to the already distinguished design of the PSA Dagger, while also reducing the overall weight of your pistol.\n Additional Features:\n Ergonomic Grip Shape\n RMR Optics Mount\n SW3 Window Cuts on Slide\n Extreme Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Co-Witness Day Sights (Not a Night Sight)\n  Sniper Green Cerakote Slide\n Threaded DLC Barrel\n 15rd Magazine (1)\n Pistol Case"
   },
   {
-    "url": "https://palmettostatearmory.com/psa-dagger-compact-9mm-pistol-with-sw4-ecc-rmr-slide-gold-tin-threaded-barrel-sniper-green.html",
-    "title": "PSA Dagger Compact 9mm Pistol With SW4 ECC RMR Slide & Gold TiN Threaded Barrel, Sniper Green",
-    "price": 329.99,
-    "original_product_image_url": "https://palmettostatearmory.com/media/catalog/product/cache/7af8331bf1196ca28793bd1e8f6ecc7b/d/g/dg01-51655202019_1626_1.jpg",
-    "product_details": {
-      "model": "Palmetto Dagger Compact",
-      "caliber": "9mm",
-      "action": "Striker Fired",
-      "weight": "22.4oz (unloaded)",
-      "overall_length": "7.65\"",
-      "overall_width": "1.28\"",
-      "overall_height": "4.78\" (Without Mag)",
-      "barrel_profile": "Threaded with Thread Protector",
-      "thread_pitch": "1/2x28 TPI",
-      "barrel_length": "4.5\"",
-      "barrel_material": "Stainless Steel",
-      "barrel_finish": "TiN, Gold",
-      "twist_rate": "SAAMI Spec 1:10",
-      "slide_material": "Stainless Steel",
-      "slide_finish": "Cerakote, Sniper Green",
-      "frame": "Polymer, Sniper Green",
-      "front_sight": "Co-Witness Sights, Black Serrated Sights (Not A Night Sight)",
-      "rear_sight": "Co-Witness Sights, Black Sights (Not A Night Sight)",
-      "safety": "Striker Block Safety & Trigger Safety",
-      "magazine": "Comes with One (1) 15rd Magazine"
-    },
-    "features": "A compact-sized polymer-framed pistol, the Palmetto Dagger with Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 15 GL9™ (15-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. A black cover plate is also included.\n The PSA Dagger SW4 Gatormouth Slide features milled windows on both sides of the slide, as well as a gator mouth-like concave cut to the front of the slide to create an enhanced look and feel, to the already distinguished design of the PSA Dagger, while also reducing the overall weight of your pistol.\n Additional Features:\n Ergonomic Grip Shape\n RMR Optics Mount\n SW4 Window Cuts on Slide\n Extreme Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Co-Witness Sights, Black Standard Sights (Not A Night Sight)\n  Sniper Green Cerakote Slide\n Sniper Green Polymer Frame\n TiN Gold Threaded Barrel\n 15rd Magazine\n Pistol Case"
-  },
-  {
     "url": "https://palmettostatearmory.com/psa-dagger-compact-9mm-pistol-with-sw4-ecc-rmr-slide-threaded-barrel-sniper-green.html",
     "title": "PSA Dagger Compact 9mm Pistol With SW4 ECC RMR Slide & Threaded Barrel, Sniper Green",
     "price": 329.99,
@@ -1057,37 +1058,6 @@
       "magazine": "Comes with One (1) 15rd Magazine"
     },
     "features": "A compact-sized polymer-framed pistol, the Palmetto Dagger with Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 15 GL9™ (15-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The slide is also finished with a  Black Cerakote  coating. \n The PSA Dagger SWRV2 Slide features milled windows on the top corners of the slide, as well as a gator mouth-like concave cut to the front of the slide to create an enhanced look and feel, to the already distinguished design of the PSA Dagger, while also reducing the overall weight of your pistol.\n Additional Features:\n Ergonomic Grip Shape\n SWRV2 Window Cuts on Slide\n Extreme Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Co-Witness Sight, Black Serrated (Not a Night Sight)\n  Black Cerakote Slide\n 4.9\" 1:10 Twist Black DLC Coated Threaded Stainless Steel Barrel\n Polymer Frame, Black\n 15rd Magazine (1)\n Pistol Case"
-  },
-  {
-    "url": "https://palmettostatearmory.com/psa-dagger-compact-9mm-pistol-with-swr-rmr-slide-threaded-barrel-fde-2-tone-rear-sight-rear.html",
-    "title": "PSA Dagger Compact 9mm Pistol With SWRV2 RMR Slide & Threaded Barrel, FDE, 2-Tone (Rear Sight Rear)",
-    "price": 349.99,
-    "original_product_image_url": "https://palmettostatearmory.com/media/catalog/product/cache/7af8331bf1196ca28793bd1e8f6ecc7b/d/g/dg01-51655131076_32824_1_1_.jpg",
-    "product_details": {
-      "model": "Palmetto Dagger Compact",
-      "caliber": "9mm",
-      "action": "Striker Fired",
-      "weight": "22.4oz (unloaded)",
-      "overall_length": "7.15\"",
-      "overall_width": "1.28\"",
-      "overall_height": "4.78\" (Without Mag)",
-      "barrel_length": "4.5\"",
-      "barrel_material": "Stainless Steel",
-      "barrel_finish": "Black DLC",
-      "twist_rate": "SAAMI Spec 1:10",
-      "barrel_profile": "Threaded with Thread Protector",
-      "thread_pitch": "1/2x28 TPI",
-      "slide_material": "Stainless Steel",
-      "slide_finish": "Cerakote Flat Dark Earth",
-      "slide": "SWRV2",
-      "optics_cut": "RMR",
-      "frame": "Polymer, Black",
-      "front_sight": "Co-Witness Sight, Black Serrated (Not a Night Sight)",
-      "rear_sight": "Co-Witness Sight, Black (Not a Night Sight)",
-      "safety": "Striker Block Safety & Trigger Safety",
-      "magazine": "Comes with One (1) 15rd Magazine"
-    },
-    "features": "A compact-sized polymer-framed pistol, the Palmetto Dagger with Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 15 GL9™ (15-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The slide is also finished with a Flat Darl Earth Cerakote coating. \n The PSA Dagger SWRV2 Slide features milled windows on the top corners of the slide, as well as a gator mouth-like concave cut to the front of the slide to create an enhanced look and feel, to the already distinguished design of the PSA Dagger, while also reducing the overall weight of your pistol.\n Additional Features:\n Ergonomic Grip Shape\n SWRV2 Window Cuts on Slide\n Extreme Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n RMR Optics Cut\n Co-Witness Sight, Black (Not a Night Sight)\n  Cerakote Flat Dark Earth Slide\n 4.5\" 1:10 Twist Black DLC Coated Threaded Stainless Steel Barrel\n Polymer Frame, Black\n 15rd Magazine (1)\n Pistol Case"
   },
   {
     "url": "https://palmettostatearmory.com/psa-dagger-compact-9mm-pistol-with-swrv2-rmr-slide-copper-threaded-barrel-flat-dark-earth.html",
@@ -1308,6 +1278,36 @@
     "features": "A compact-sized polymer-framed pistol, the Palmetto Dagger with Extreme Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 15 GL9™ (15-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Extreme Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster.\n The slide is also finished with a Threaded DLC Barrel, FDE Cerakote and RMR footprint for compatibility with RMR style reflex sights. A black cover plate is also included. The milled windows on the left and right sides of the slide create an enhanced look and feel, to the already distinguished design of the PSA Dagger, while also reducing the overall weight of your pistol. Ships in Palmetto State Armory Soft Pistol Case."
   },
   {
+    "url": "https://palmettostatearmory.com/psa-dagger-compact-sw1-rmr-pistol-with-threaded-copper-barrel-fde-rsf.html",
+    "title": "PSA Dagger Compact SW1 RMR Pistol With Threaded Copper Barrel, FDE",
+    "price": 329.99,
+    "original_product_image_url": "https://palmettostatearmory.com/media/catalog/product/cache/7af8331bf1196ca28793bd1e8f6ecc7b/d/g/dg01-51655201485_112525_1.jpg",
+    "product_details": {
+      "model": "Palmetto Dagger Compact",
+      "caliber": "9mm",
+      "action": "Striker Fired",
+      "weight": "22.4oz (unloaded)",
+      "overall_length": "7.65\"",
+      "overall_width": "1.28\"",
+      "overall_height": "4.78\" (Without Mag)",
+      "barrel_profile": "Threaded with Thread Protector",
+      "barrel_length": "4.5\"",
+      "barrel_material": "Stainless Steel",
+      "barrel_finish": "Copper PVD",
+      "thread_pitch": "1/2x28 TPI",
+      "twist_rate": "SAAMI Spec 1:10",
+      "slide_material": "Stainless Steel",
+      "slide_finish": "Flat Dark Earth Cerakote",
+      "frame": "Polymer, Flat Dark Earth",
+      "front_sight": "Co-Witness Serrated Sight, Black (Not a Night Sight)",
+      "rear_sight": "Co-Witness Sight, Black (Not a Night Sight)",
+      "safety": "Striker Block Safety & Trigger Safety",
+      "magazine": "Comes with One (1) 15rd Magazine",
+      "optics_mount": "RMR Pattern"
+    },
+    "features": "A compact-sized polymer-framed pistol, the Palmetto Dagger with Extreme Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 15 GL9™ (15-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Extreme Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The slide is also finished with a Flat Dark Earth coating and RMR footprint for compatibility with RMR style reflex sights. A black cover plate is also included.\n The PSA Dagger SW1 Slide features optics cut positioned behind the front and rear sight offering the perfect co-witness sight picture. The milled windows on the left and right sides of the slide create an enhanced look and feel, to the already distinguished design of the PSA Dagger, while also reducing the overall weight of your pistol. \n Ships in Palmetto State Armory Soft Pistol Case. \n Additional Features:\n Ergonomic Grip Shape\n RMR Optics Mount - Rear Sight Forward\n SW1 Window Cuts on Slide\n Extreme Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Co-Witness Sights\n  Flat Dark Earth Cerakote Slide\n Flat Dark Earth Polymer Frame\n Copper PVD Barrel\n 15rd Magazine\n Pistol Case"
+  },
+  {
     "url": "https://palmettostatearmory.com/psa-dagger-compact-sw1-rmr-pistol-with-threaded-copper-barrel-fde.html",
     "title": "PSA Dagger Compact SW1 RMR Pistol With Threaded Copper Barrel, FDE",
     "price": 339.99,
@@ -1334,6 +1334,35 @@
       "optics_mount": "RMR Pattern"
     },
     "features": "A compact-sized polymer-framed pistol, the Palmetto Dagger with Extreme Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 15 GL9™ (15-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Extreme Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster.\n The slide is also finished with a Threaded Copper Barrel, FDE Cerakote and RMR footprint for compatibility with RMR style reflex sights. A black cover plate is also included. The milled windows on the left and right sides of the slide create an enhanced look and feel, to the already distinguished design of the PSA Dagger, while also reducing the overall weight of your pistol. Ships in Palmetto State Armory Soft Pistol Case."
+  },
+  {
+    "url": "https://palmettostatearmory.com/psa-dagger-compact-sw3-rmr-pistol-w-copper-spiral-fluted-threaded-barrel-flat-dark-earth.html",
+    "title": "PSA Dagger Compact SW3 RMR Pistol W/Copper Spiral Fluted Threaded Barrel, Flat Dark Earth",
+    "price": 359.99,
+    "original_product_image_url": "https://palmettostatearmory.com/media/catalog/product/cache/7af8331bf1196ca28793bd1e8f6ecc7b/d/g/dg01-51655201577_122225_1.jpg",
+    "product_details": {
+      "model": "Palmetto Dagger Compact",
+      "caliber": "9mm",
+      "action": "Striker Fired",
+      "weight": "22.4oz (unloaded)",
+      "overall_length": "7.65\"",
+      "overall_width": "1.28\"",
+      "overall_height": "4.78\" (Without Mag)",
+      "barrel_profile": "Threaded with Thread Protector",
+      "thread_pitch": "1/2x28 TPI",
+      "barrel_length": "4.5\"",
+      "barrel_material": "Stainless Steel, Spiral Fluted",
+      "barrel_finish": "Copper PVD",
+      "twist_rate": "SAAMI Spec 1:10",
+      "slide_material": "Stainless Steel",
+      "slide_finish": "FDE Cerakote",
+      "frame": "Polymer, FDE",
+      "front_sight": "Co-Witness Day Sight (Not a Night Sight)",
+      "rear_sight": "Co-Witness Day Sight (Not A Night Sight)",
+      "safety": "Striker Block Safety & Trigger Safety",
+      "magazine": "Comes with One (1) 15rd Magazines"
+    },
+    "features": "A compact-sized polymer-framed pistol, the Palmetto Dagger with Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 15 GL9™ (15-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The slide is also finished with a FDE Cerakote finish and RMR footprint for compatibility with like-style reflex sights. A black cover plate is also included.\n The PSA Dagger SW3 Gatormouth Slide features milled windows on both sides of the slide, as well as a gator mouth-like concave cut to the front of the slide to create an enhanced look and feel, to the already distinguished design of the PSA Dagger, while also reducing the overall weight of your pistol.\n Additional Features:\n Ergonomic Grip Shape\n RMR Optics Mount\n SW3 Window Cuts on Slide\n Extreme Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Co-Witness Day Sights (Not a Night Sight)\n  FDE Cerakote Slide\n Spiral Fluted Threaded Copper PVD Barrel\n 15rd Magazine (1)\n Pistol Case"
   },
   {
     "url": "https://palmettostatearmory.com/psa-dagger-compact-sw3-rmr-pistol-with-non-threaded-barrel-black.html",
@@ -1390,35 +1419,6 @@
       "optics_mount": "RMR Pattern"
     },
     "features": "A compact-sized polymer-framed pistol, the Palmetto Dagger with Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 15 GL9™ (15-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The slide is also finished with a Cerakote Flat Dark Earth finish and RMR footprint for compatibility with like-style reflex sights. A black cover plate is also included.\n The PSA Dagger SW3 Gatormouth Slide features milled windows on both sides of the slide, as well as a gator mouth-like concave cut to the front of the slide to create an enhanced look and feel, to the already distinguished design of the PSA Dagger, while also reducing the overall weight of your pistol.\n Additional Features:\n Ergonomic Grip Shape\n RMR Optics Mount\n SW3 Window Cuts on Slide\n Extreme Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Co-Witness Day Sights (Not a Night Sight)\n  Cerakote Flat Dark Earth Slide\n DLC Barrel\n 15rd Magazine (1)\n Pistol Case"
-  },
-  {
-    "url": "https://palmettostatearmory.com/psa-dagger-compact-sw3-rmr-pistol-with-threaded-barrel-fde.html",
-    "title": "PSA Dagger Compact SW3 RMR Pistol With Threaded Barrel, FDE",
-    "price": 329.99,
-    "original_product_image_url": "https://palmettostatearmory.com/media/catalog/product/cache/7af8331bf1196ca28793bd1e8f6ecc7b/d/g/dg01-51655201575_12525_1.jpg",
-    "product_details": {
-      "model": "Palmetto Dagger Compact",
-      "caliber": "9mm",
-      "action": "Striker Fired",
-      "weight": "22.4oz (unloaded)",
-      "overall_length": "7.65\"",
-      "overall_width": "1.28\"",
-      "overall_height": "4.78\" (Without Mag)",
-      "barrel_profile": "Threaded with Thread Protector",
-      "thread_pitch": "1/2x28 TPI",
-      "barrel_length": "4.5\"",
-      "barrel_material": "Stainless Steel",
-      "barrel_finish": "DLC",
-      "twist_rate": "SAAMI Spec 1:10",
-      "slide_material": "Stainless Steel",
-      "slide_finish": "Flat Dark Earth Cerakote",
-      "frame": "Polymer, Flat Dark Earth",
-      "front_sight": "Co-Witness Day Sight (Not a Night Sight)",
-      "rear_sight": "Co-Witness Day Sight (Not A Night Sight)",
-      "safety": "Striker Block Safety & Trigger Safety",
-      "magazine": "Comes with One (1) 15rd Magazines"
-    },
-    "features": "A compact-sized polymer-framed pistol, the Palmetto Dagger with Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 15 GL9™ (15-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The slide is also finished with a Cerakote Flat Dark Earth finish and RMR footprint for compatibility with like-style reflex sights. A black cover plate is also included.\n The PSA Dagger SW3 Gatormouth Slide features milled windows on both sides of the slide, as well as a gator mouth-like concave cut to the front of the slide to create an enhanced look and feel, to the already distinguished design of the PSA Dagger, while also reducing the overall weight of your pistol.\n Additional Features:\n Ergonomic Grip Shape\n RMR Optics Mount\n SW3 Window Cuts on Slide\n Extreme Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Co-Witness Day Sights (Not a Night Sight)\n  Cerakote Flat Dark Earth Slide\n DLC Threaded Barrel\n 15rd Magazine (1)\n Pistol Case"
   },
   {
     "url": "https://palmettostatearmory.com/psa-dagger-compact-sw3-rmr-pistol-with-threaded-barrel-w-10-15rd-mags-fde.html",
@@ -1593,35 +1593,6 @@
       "magazine": "Comes with One (1) 15rd Magazine"
     },
     "features": "A compact-sized polymer-framed pistol, the Palmetto Dagger with Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 15 GL9™ (15-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The slide is also finished with a Black Cerakote finish and RMR footprint for compatibility with like-style reflex sights. A black cover plate is also included.\n The PSA Dagger SW4 Gatormouth Slide features milled windows on both sides of the slide, as well as a gator mouth-like concave cut to the front of the slide to create an enhanced look and feel, to the already distinguished design of the PSA Dagger, while also reducing the overall weight of your pistol.\n Additional Features:\n Ergonomic Grip Shape\n RMR Optics Mount\n SW4 Window Cuts on Slide\n Extreme Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Co-Witness Sights, Black Standard Sights (Not A Night Sight)\n  Black Cerakote Slide\n Black Polymer Frame\n DLC Threaded Barrel\n 15rd Magazine\n Pistol Case"
-  },
-  {
-    "url": "https://palmettostatearmory.com/psa-dagger-compact-sw4-rmr-pistol-with-threaded-barrel-w-10-15rd-mags-black.html",
-    "title": "PSA Dagger Compact SW4 RMR Pistol With Threaded Barrel & 10-15rd Mags, Black",
-    "price": 439.99,
-    "original_product_image_url": "https://palmettostatearmory.com/media/catalog/product/cache/7af8331bf1196ca28793bd1e8f6ecc7b/d/g/dg01-51655201869_3926_1.jpg",
-    "product_details": {
-      "model": "Palmetto Dagger Compact",
-      "caliber": "9mm",
-      "action": "Striker Fired",
-      "weight": "22.4oz (unloaded)",
-      "overall_length": "7.65\"",
-      "overall_width": "1.28\"",
-      "overall_height": "4.78\" (Without Mag)",
-      "barrel_profile": "Threaded with Thread Protector",
-      "thread_pitch": "1/2x28 TPI",
-      "barrel_length": "4.5\"",
-      "barrel_material": "Stainless Steel",
-      "barrel_finish": "DLC",
-      "twist_rate": "SAAMI Spec 1:10",
-      "slide_material": "Stainless Steel",
-      "slide_finish": "Black Cerakote",
-      "frame": "Polymer, Black",
-      "front_sight": "Co-Witness Sights, Black Serrated Sights (Not A Night Sight)",
-      "rear_sight": "Co-Witness Sights, Black Sights (Not A Night Sight)",
-      "safety": "Striker Block Safety & Trigger Safety",
-      "magazine": "Comes with One (10) 15rd Magazine"
-    },
-    "features": "A compact-sized polymer-framed pistol, the Palmetto Dagger with Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 15 GL9™ (15-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The slide is also finished with a Black Cerakote finish and RMR footprint for compatibility with like-style reflex sights. A black cover plate is also included.\n The PSA Dagger SW4 Gatormouth Slide features milled windows on both sides of the slide, as well as a gator mouth-like concave cut to the front of the slide to create an enhanced look and feel, to the already distinguished design of the PSA Dagger, while also reducing the overall weight of your pistol.\n Additional Features:\n Ergonomic Grip Shape\n RMR Optics Mount\n SW4 Window Cuts on Slide\n Extreme Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Co-Witness Sights, Black Standard Sights (Not A Night Sight)\n  Black Cerakote Slide\n Black Polymer Frame\n DLC Threaded Barrel\n 10x 15rd Magazines\n Pistol Case"
   },
   {
     "url": "https://palmettostatearmory.com/psa-dagger-compact-sw4-rmr-pistol-with-tin-threaded-barrel-black.html",
@@ -1865,62 +1836,6 @@
     "features": "A Full-sized polymer-framed pistol with integrated compensator, the Palmetto Dagger Full Size - SC introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, this Dagger is fed from a supplied PMAG® 17 GL9™ (17-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The Extreme Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster while the slide-integrated compensator helps to reduce muzzle rise and felt recoil. This slide is also finished with a FDE Cerakote coating and RMR footprint for compatibility with RMR-style reflex sights. A black cover plate is also included. \n Additional Features:\n Ergonomic Grip Shape\n RMR Pattern Optics Mount\n Extreme Carry Cut™ Compact C-1 Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Co-Witness Sights (These are not night sights)\n  FDE Cerakote Slide\n DLC Coated Barrel\n 17rd Magazine (1)\n Pistol Case"
   },
   {
-    "url": "https://palmettostatearmory.com/psa-dagger-full-size-s-9mm-pistol-with-extreme-carry-cut-rmr-slide-threaded-barrel-black-dlc.html",
-    "title": "PSA Dagger Full Size - S 9mm Pistol With Extreme Carry Cut RMR Slide & Threaded Barrel, Black",
-    "price": 319.99,
-    "original_product_image_url": "https://palmettostatearmory.com/media/catalog/product/cache/7af8331bf1196ca28793bd1e8f6ecc7b/d/g/dg02-51655130271_1.jpg",
-    "product_details": {
-      "model": "Palmetto Dagger Full Size - S",
-      "caliber": "9mm",
-      "action": "Striker Fired",
-      "weight": "22.5oz (unloaded)",
-      "overall_length": "7.15\"",
-      "overall_width": "1.28\"",
-      "overall_height": "5.38\" (Without Mag)",
-      "barrel_length": "4.5\"",
-      "barrel_material": "Stainless Steel",
-      "barrel_finish": "DLC Coating",
-      "twist_rate": "SAAMI Spec 1:10",
-      "slide_material": "Stainless Steel",
-      "slide_finish": "Black Cerakote Coating",
-      "frame": "Polymer",
-      "front_sight": "Co-Witness (Not a Night Sight)",
-      "rear_sight": "Co-Witness (Not a Night Sight)",
-      "safety": "Striker Block Safety & Trigger Safety",
-      "magazine": "Comes with One (1) 17rd Magazine",
-      "optics_mount": "RMR Pattern"
-    },
-    "features": "A Full-sized polymer-framed pistol, the Palmetto Dagger Full Size - S with Extreme Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 17 GL9™ (17-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Extreme Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. This slide is also finished with a Black Cerakote coating and RMR footprint for compatibility with RMR-style reflex sights. A black cover plate is also included.\n The PSA Full Size - S Dagger offers the ergonomics of a full-size frame while utilizing a compact slide. Our Full Size - S Dagger is compatible with all of our Dagger Compact slides and components. \n Ships in Palmetto State Armory Soft Pistol Case. \n Additional Features:\n Ergonomic Grip Shape\n RMR Pattern Optics Mount\n Extreme Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Co-Witness Sights (These are not night sights)\n  Black Black Cerakote Slide\n DLC Coated Barrel\n 17rd Magazine\n Pistol Case"
-  },
-  {
-    "url": "https://palmettostatearmory.com/psa-dagger-full-size-s-9mm-pistol-with-sw1-rmr-threaded-barrel-5-15rd-5-17rd-mags-black.html",
-    "title": "PSA Dagger Full Size - S 9mm Pistol with SW1 RMR, Threaded Barrel & 5 17rd & 5 27rd Mags, Black",
-    "price": 429.99,
-    "original_product_image_url": "https://palmettostatearmory.com/media/catalog/product/cache/7af8331bf1196ca28793bd1e8f6ecc7b/d/g/dg02-51655210745_31926_1.jpg",
-    "product_details": {
-      "model": "Palmetto Dagger Full Size - S",
-      "caliber": "9mm",
-      "action": "Striker Fired",
-      "overall_length": "7.65\"",
-      "overall_width": "1.28\"",
-      "overall_height": "5.38\" (Without Mag)",
-      "barrel_length": "4.5\"",
-      "barrel_thread": "1/2x28 TPI",
-      "barrel_material": "Stainless Steel",
-      "barrel_finish": "Black DLC",
-      "twist_rate": "SAAMI Spec 1:10",
-      "slide_material": "Stainless Steel",
-      "slide_finish": "Black Cerkote",
-      "frame": "Polymer, Black",
-      "front_sight": "Co-Witness Day Sight (Not a Night Sight)",
-      "rear_sight": "Co-Witness Day Sight (Not A Night Sight)",
-      "safety": "Striker Block Safety & Trigger Safety",
-      "magazine": "Comes with Five (5) 17rd & Five (5) 27rd Mags",
-      "thread_protector": "Included"
-    },
-    "features": "A Full-sized polymer-framed pistol, the Palmetto Dagger Full Size - S with Extreme Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from supplied PMAG® 17 & 27 round magazines and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Extreme Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The RMR slide is also finished with a Black Cerakcote coating.\n The PSA Dagger SW1 Rear Sight Forward Slide features optics cut positioned behind the rear sight offering the perfect co-witness sight picture. The milled windows on the left and right sides of the slide create an enhanced look and feel, to the already distinguished design of the PSA Dagger, while also reducing the overall weight of your pistol.\n The PSA Full Size - S Dagger offers the ergonomics of a full-size frame while utilizing a compact slide. Our Full Size - S Dagger is compatible with all of our Dagger Compact slides and components.\n Ships in Palmetto State Armory Soft Pistol Case. \n Additional Features:\n  Ergonomic Grip Shape SW1 Window Cuts on Slide Extreme Carry Cuts™ on Slide Aggressive Grip Texturing Striker Fired Flat Faced Trigger Striker Block Safety and Trigger Safety Co-Witness Day Sight (Not a Night Sight) Polymer Frame, Black  Stainless Steel Slide, Black Cerakote   Threaded Barrel, Black DLC  Five (5) 17rd & Five (5) 27rd Mags Pistol Case, Black"
-  },
-  {
     "url": "https://palmettostatearmory.com/psa-dagger-full-size-s-9mm-pistol-with-sw1-rmr-with-threaded-barrel-ameriglo-lower-1-3-co-witness-10-17rd-mags-bag-fde-rear-sight-rear.html",
     "title": "PSA Dagger Full Size - S 9mm Pistol with SW1 RMR with Threaded Barrel & 10 17rd Mags & Bag, FDE (Rear Sight Rear)",
     "price": 469.99,
@@ -1938,35 +1853,6 @@
       "capacity": "17"
     },
     "features": "A Full-sized polymer-framed pistol, the Palmetto Dagger Full Size - S with Extreme Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 17 GL9™ (17-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Extreme Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The slide is also finished with a Flat Dark Earth Cerakote coating.\n The PSA Dagger SW1 Rear Sight Rear Slide features an optics cut positioned between the front and rear sight offering the perfect co-witness sight picture. The milled windows on the left and right sides of the slide create an enhanced look and feel, to the already distinguished design of the PSA Dagger, while also reducing the overall weight of your pistol.\n The PSA Full Size - S Dagger offers the ergonomics of a full-size frame while utilizing a compact slide. Our Full Size - S Dagger is compatible with all of our Dagger Compact slides and components.\n Ships in Palmetto State Armory Soft Pistol Case. \n Additional Features:\n Ergonomic Grip Shape\n SW1 Window Cuts on Slide\n Extreme Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Co-Witness (Not a Night Sight)\n  Flat Dark Earth Cerakote Slide\n DLC Coated Barrel\n 17rd Magazine (Ships With 10)\n Pistol Case"
-  },
-  {
-    "url": "https://palmettostatearmory.com/psa-dagger-full-size-s-9mm-sw1-rmr-pistol-with-copper-threaded-barrel-sniper-green.html",
-    "title": "PSA Dagger Full Size - S 9mm SW1 RMR Pistol With Copper Threaded Barrel, Sniper Green",
-    "price": 339.99,
-    "original_product_image_url": "https://palmettostatearmory.com/media/catalog/product/cache/7af8331bf1196ca28793bd1e8f6ecc7b/d/g/dg02-51655202125_2426_1.jpg",
-    "product_details": {
-      "model": "Palmetto Dagger Full Size - S",
-      "caliber": "9mm",
-      "action": "Striker Fired",
-      "weight": "22.5oz (unloaded)",
-      "overall_length": "7.65\"",
-      "overall_width": "1.28\"",
-      "overall_height": "5.38\" (Without Mag)",
-      "barrel_length": "4.5\"",
-      "barrel_thread": "1/2x28 TPI",
-      "barrel_material": "Stainless Steel",
-      "barrel_finish": "Copper PVD",
-      "twist_rate": "SAAMI Spec 1:10",
-      "slide_material": "Stainless Steel",
-      "slide_finish": "Cerakote, Sniper Green",
-      "frame": "Polymer, Sniper Green",
-      "front_sight": "Co-Witness Day Sight (Not a Night Sight)",
-      "rear_sight": "Co-Witness Day Sight (Not A Night Sight)",
-      "safety": "Striker Block Safety & Trigger Safety",
-      "magazine": "Comes with One (1) 17rd Magazine",
-      "thread_protector": "Included"
-    },
-    "features": "A Full-sized polymer-framed pistol, the Palmetto Dagger Full Size - S with Extreme Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 17 GL9™ (17-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Extreme Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The RMR slide is also finished with a Cerakote Sniper Green coating.\n The PSA Dagger SW1 Rear Sight Rear Slide features optics cut positioned between the front and rear sight offering the perfect co-witness sight picture. The milled windows on the left and right sides of the slide create an enhanced look and feel, to the already distinguished design of the PSA Dagger, while also reducing the overall weight of your pistol.\n The PSA Full Size - S Dagger offers the ergonomics of a full-size frame while utilizing a compact slide. Our Full Size - S Dagger is compatible with all of our Dagger Compact slides and components.\n Ships in Palmetto State Armory Soft Pistol Case. \n Additional Features:\n  Ergonomic Grip Shape SW1 Window Cuts on Slide Extreme Carry Cuts™ on Slide Aggressive Grip Texturing Striker Fired Flat Faced Trigger Striker Block Safety and Trigger Safety Co-Witness Day Sight (Not a Night Sight) Sniper Green Cerakoted Slide Copper PVD Threaded Barrel 17rd Magazine Pistol Case"
   },
   {
     "url": "https://palmettostatearmory.com/psa-dagger-full-size-s-9mm-sw1-rmr-pistol-with-threaded-barrel-1-3-lower-sights.html",
@@ -2143,35 +2029,6 @@
     "features": "A Full-sized polymer-framed pistol, the Palmetto Dagger Full Size - S with Extreme Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 17 GL9™ (17-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Extreme Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The RMR slide is also finished with a Sniper Green Cerakote coating.\n The PSA Dagger SW2 Slide features optics cut positioned behind the front and rear sight offering the perfect co-witness sight picture. The milled windows on the left and right sides of the slide create an enhanced look and feel, to the already distinguished design of the PSA Dagger, while also reducing the overall weight of your pistol.\n Ships in Palmetto State Armory Soft Pistol Case. \n Additional Features:\n  Ergonomic Grip Shape SW2 Window Cuts on Slide Extreme Carry Cuts™ on Slide Aggressive Grip Texturing Striker Fired Flat Faced Trigger Striker Block Safety and Trigger Safety Co-Witness Day Sight (Not a Night Sight) Polymer Frame, Sniper Green Stainless Steel Slide, Sniper Green Cerakote  Threaded Barrel, DLC 17rd Magazine Pistol Case"
   },
   {
-    "url": "https://palmettostatearmory.com/psa-dagger-full-size-s-9mm-sw2-rmr-pistol-with-tin-threaded-barrel-sniper-green.html",
-    "title": "PSA Dagger Full Size - S 9mm SW2 RMR Pistol With TiN Threaded Barrel, Sniper Green",
-    "price": 339.99,
-    "original_product_image_url": "https://palmettostatearmory.com/media/catalog/product/cache/7af8331bf1196ca28793bd1e8f6ecc7b/d/g/dg02-51655202129_2626_1.jpg",
-    "product_details": {
-      "model": "Palmetto Dagger Full Size - S",
-      "caliber": "9mm",
-      "action": "Striker Fired",
-      "weight": "22.5oz (unloaded)",
-      "overall_length": "7.65\"",
-      "overall_width": "1.28\"",
-      "overall_height": "5.38\" (Without Mag)",
-      "barrel_length": "4.5\"",
-      "barrel_thread": "1/2x28 TPI",
-      "barrel_material": "Stainless Steel",
-      "barrel_finish": "Gold TiN",
-      "twist_rate": "SAAMI Spec 1:10",
-      "slide_material": "Stainless Steel",
-      "slide_finish": "Sniper Green Cerakote",
-      "frame": "Polymer, Sniper Green",
-      "front_sight": "Co-Witness Day Sight (Not a Night Sight)",
-      "rear_sight": "Co-Witness Day Sight (Not A Night Sight)",
-      "safety": "Striker Block Safety & Trigger Safety",
-      "magazine": "Comes with One (1) 17rd Magazine",
-      "thread_protector": "Included"
-    },
-    "features": "A Full-sized polymer-framed pistol, the Palmetto Dagger Full Size - S with Extreme Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 17 GL9™ (17-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Extreme Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The RMR slide is also finished with a Sniper Green Cerakote coating.\n The PSA Dagger SW2 Slide features optics cut positioned behind the front and rear sight offering the perfect co-witness sight picture. The milled windows on the left and right sides of the slide create an enhanced look and feel, to the already distinguished design of the PSA Dagger, while also reducing the overall weight of your pistol.\n Ships in Palmetto State Armory Soft Pistol Case. \n Additional Features:\n  Ergonomic Grip Shape SW2 Window Cuts on Slide Extreme Carry Cuts™ on Slide Aggressive Grip Texturing Striker Fired Flat Faced Trigger Striker Block Safety and Trigger Safety Co-Witness Day Sight (Not a Night Sight) Polymer Frame, Sniper Green Stainless Steel Slide, Sniper Green Cerakote  Threaded Barrel, Gold TiN 17rd Magazine Pistol Case"
-  },
-  {
     "url": "https://palmettostatearmory.com/psa-dagger-full-size-s-9mm-sw3-rmr-pistol-with-copper-threaded-barrel-sniper-green.html",
     "title": "PSA Dagger Full Size - S 9mm SW3 RMR Pistol With Copper Threaded Barrel, Sniper Green",
     "price": 339.99,
@@ -2201,34 +2058,6 @@
     "features": "A full-sized polymer-framed pistol, the Palmetto Dagger with Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 17-Round magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The slide is also finished with a Sniper Green Cerakote finish and RMR footprint for compatibility with like-style reflex sights. A black cover plate is also included.\n The PSA Dagger SW3 Gatormouth Slide features milled windows on both sides of the slide, as well as a gator mouth-like concave cut to the front of the slide to create an enhanced look and feel, to the already distinguished design of the PSA Dagger, while also reducing the overall weight of your pistol.\n Additional Features:\n Ergonomic Grip Shape\n RMR Optics Mount\n SW3 Window Cuts on Slide\n Extreme Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Co-Witness Day Sights (Not a Night Sight)\n  Cerakote Sniper Green Slide\n Copper PVD Threaded Barrel\n 17rd Magazine (1)\n Pistol Case"
   },
   {
-    "url": "https://palmettostatearmory.com/psa-dagger-full-size-s-9mm-sw3-rmr-pistol-with-non-threaded-barrel-black.html",
-    "title": "PSA Dagger Full Size - S 9mm SW3 RMR Pistol With Non Threaded Barrel, Black",
-    "price": 319.99,
-    "original_product_image_url": "https://palmettostatearmory.com/media/catalog/product/cache/7af8331bf1196ca28793bd1e8f6ecc7b/d/g/dg02-51655202143_2926_1.jpg",
-    "product_details": {
-      "model": "Palmetto Dagger Full Size - S",
-      "caliber": "9mm",
-      "action": "Striker Fired",
-      "weight": "22.4oz (unloaded)",
-      "overall_length": "7.65\"",
-      "overall_width": "1.28\"",
-      "overall_height": "5.38\" (Without Mag)",
-      "barrel_profile": "Threaded with Thread Protector",
-      "barrel_length": "3.9\"",
-      "barrel_material": "Stainless Steel",
-      "barrel_finish": "DLC",
-      "twist_rate": "SAAMI Spec 1:10",
-      "slide_material": "Stainless Steel",
-      "slide_finish": "Black Cerakote",
-      "frame": "Polymer, Black",
-      "front_sight": "Co-Witness Day Sight (Not a Night Sight)",
-      "rear_sight": "Co-Witness Day Sight (Not A Night Sight)",
-      "safety": "Striker Block Safety & Trigger Safety",
-      "magazine": "Comes with One (1) 17rd Magazines"
-    },
-    "features": "A full-sized polymer-framed pistol, the Palmetto Dagger with Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 17-Round magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The slide is also finished with a Black Cerakote finish and RMR footprint for compatibility with like-style reflex sights. A black cover plate is also included.\n The PSA Dagger SW3 Gatormouth Slide features milled windows on both sides of the slide, as well as a gator mouth-like concave cut to the front of the slide to create an enhanced look and feel, to the already distinguished design of the PSA Dagger, while also reducing the overall weight of your pistol.\n Additional Features:\n Ergonomic Grip Shape\n RMR Optics Mount\n SW3 Window Cuts on Slide\n Extreme Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Co-Witness Day Sights (Not a Night Sight)\n  Cerakote Black Slide\n DLC Barrel\n 17rd Magazine (1)\n Pistol Case"
-  },
-  {
     "url": "https://palmettostatearmory.com/psa-dagger-full-size-s-9mm-sw3-rmr-pistol-with-stainless-non-threaded-barrel-lower-1-3-day-sights-with10-17rd-magazines-and-bag-black.html",
     "title": "PSA Dagger Full Size - S 9mm SW3 RMR Pistol With Stainless Non-Threaded Barrel  With10 -17rd Magazines and Bag, Black",
     "price": 429.99,
@@ -2244,35 +2073,6 @@
       "dimensions": "13.6\" x 12.2\" x 2.6\""
     },
     "features": "A Full-sized polymer-framed pistol, the Palmetto Dagger Full Size - S with Extreme Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 17 GL9™ (17-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Extreme Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The slide is also finished with a Black DLC coating.\n The PSA Dagger SW3 Gatormouth Slide features milled windows on both sides of the slide, as well as a gator mouth-like concave cut to the front of the slide to create an enhanced look and feel, to the already distinguished design of the PSA Dagger, while also reducing the overall weight of your pistol.\n The PSA Full Size - S Dagger offers the ergonomics of a full-size frame while utilizing a compact slide. Our Full Size - S Dagger is compatible with all of our Dagger Compact slides and components.\n Ships in Palmetto State Armory Soft Pistol Case. \n Additional Features:\n Ergonomic Grip Shape\n SW3 Window Cuts on Slide\n Extreme Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Ameriglo Lower Co-Witness Sights (These are not night sights)\n  Black DLC Slide \n Stainless PVD Barrel\n 17rd Magazine (Ships With 10)\n Pistol Case"
-  },
-  {
-    "url": "https://palmettostatearmory.com/psa-dagger-full-size-s-9mm-sw3-rmr-pistol-with-threaded-barrel-black.html",
-    "title": "PSA Dagger Full Size - S 9mm SW3 RMR Pistol With Threaded Barrel, Black",
-    "price": 329.99,
-    "original_product_image_url": "https://palmettostatearmory.com/media/catalog/product/cache/7af8331bf1196ca28793bd1e8f6ecc7b/d/g/dg02-51655202142_2926_1.jpg",
-    "product_details": {
-      "model": "Palmetto Dagger Full Size - S",
-      "caliber": "9mm",
-      "action": "Striker Fired",
-      "weight": "22.4oz (unloaded)",
-      "overall_length": "7.65\"",
-      "overall_width": "1.28\"",
-      "overall_height": "5.38\" (Without Mag)",
-      "barrel_profile": "Threaded with Thread Protector",
-      "thread_pitch": "1/2x28 TPI",
-      "barrel_length": "4.5\"",
-      "barrel_material": "Stainless Steel",
-      "barrel_finish": "DLC",
-      "twist_rate": "SAAMI Spec 1:10",
-      "slide_material": "Stainless Steel",
-      "slide_finish": "Black Cerakote",
-      "frame": "Polymer, Black",
-      "front_sight": "Co-Witness Day Sight (Not a Night Sight)",
-      "rear_sight": "Co-Witness Day Sight (Not A Night Sight)",
-      "safety": "Striker Block Safety & Trigger Safety",
-      "magazine": "Comes with One (1) 17rd Magazines"
-    },
-    "features": "A full-sized polymer-framed pistol, the Palmetto Dagger with Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 17-Round magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The slide is also finished with a Black Cerakote finish and RMR footprint for compatibility with like-style reflex sights. A black cover plate is also included.\n The PSA Dagger SW3 Gatormouth Slide features milled windows on both sides of the slide, as well as a gator mouth-like concave cut to the front of the slide to create an enhanced look and feel, to the already distinguished design of the PSA Dagger, while also reducing the overall weight of your pistol.\n Additional Features:\n Ergonomic Grip Shape\n RMR Optics Mount\n SW3 Window Cuts on Slide\n Extreme Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Co-Witness Day Sights (Not a Night Sight)\n  Cerakote Black Slide\n DLC Threaded Barrel\n 17rd Magazine (1)\n Pistol Case"
   },
   {
     "url": "https://palmettostatearmory.com/psa-dagger-full-size-s-9mm-sw3-rmr-pistol-with-threaded-barrel-sniper-green.html",
@@ -2302,35 +2102,6 @@
       "magazine": "Comes with One (1) 17rd Magazines"
     },
     "features": "A full-sized polymer-framed pistol, the Palmetto Dagger with Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 17-Round magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The slide is also finished with a Sniper Green Cerakote finish and RMR footprint for compatibility with like-style reflex sights. A black cover plate is also included.\n The PSA Dagger SW3 Gatormouth Slide features milled windows on both sides of the slide, as well as a gator mouth-like concave cut to the front of the slide to create an enhanced look and feel, to the already distinguished design of the PSA Dagger, while also reducing the overall weight of your pistol.\n Additional Features:\n Ergonomic Grip Shape\n RMR Optics Mount\n SW3 Window Cuts on Slide\n Extreme Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Co-Witness Day Sights (Not a Night Sight)\n  Cerakote Sniper Green Slide\n DLC Threaded Barrel\n 17rd Magazine (1)\n Pistol Case"
-  },
-  {
-    "url": "https://palmettostatearmory.com/psa-dagger-full-size-s-9mm-sw3-rmr-pistol-with-tin-threaded-barrel-black.html",
-    "title": "PSA Dagger Full Size - S 9mm SW3 RMR Pistol With TiN Threaded Barrel, Black",
-    "price": 339.99,
-    "original_product_image_url": "https://palmettostatearmory.com/media/catalog/product/cache/7af8331bf1196ca28793bd1e8f6ecc7b/d/g/dg02-51655202144_21026_1.jpg",
-    "product_details": {
-      "model": "Palmetto Dagger Full Size - S",
-      "caliber": "9mm",
-      "action": "Striker Fired",
-      "weight": "22.4oz (unloaded)",
-      "overall_length": "7.65\"",
-      "overall_width": "1.28\"",
-      "overall_height": "5.38\" (Without Mag)",
-      "barrel_profile": "Threaded with Thread Protector",
-      "thread_pitch": "1/2x28 TPI",
-      "barrel_length": "4.5\"",
-      "barrel_material": "Stainless Steel",
-      "barrel_finish": "Gold TiN",
-      "twist_rate": "SAAMI Spec 1:10",
-      "slide_material": "Stainless Steel",
-      "slide_finish": "Black Cerakote",
-      "frame": "Polymer, Black",
-      "front_sight": "Co-Witness Day Sight (Not a Night Sight)",
-      "rear_sight": "Co-Witness Day Sight (Not A Night Sight)",
-      "safety": "Striker Block Safety & Trigger Safety",
-      "magazine": "Comes with One (1) 17rd Magazines"
-    },
-    "features": "A full-sized polymer-framed pistol, the Palmetto Dagger with Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 17-Round magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The slide is also finished with a Black Cerakote finish and RMR footprint for compatibility with like-style reflex sights. A black cover plate is also included.\n The PSA Dagger SW3 Gatormouth Slide features milled windows on both sides of the slide, as well as a gator mouth-like concave cut to the front of the slide to create an enhanced look and feel, to the already distinguished design of the PSA Dagger, while also reducing the overall weight of your pistol.\n Additional Features:\n Ergonomic Grip Shape\n RMR Optics Mount\n SW3 Window Cuts on Slide\n Extreme Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Co-Witness Day Sights (Not a Night Sight)\n  Cerakote Black Slide\n Gold TiN Threaded Barrel\n 17rd Magazine (1)\n Pistol Case"
   },
   {
     "url": "https://palmettostatearmory.com/psa-dagger-full-size-s-blk-blk-dlc-rmr-threaded-barrel-1-3-lower-soft-case-with-10-17rd-mags.html",
@@ -2427,6 +2198,36 @@
     "features": "A Full-sized polymer-framed pistol, the Palmetto Dagger Full Size - S with Extreme Carry Cuts™ introduces game-changing ergonomics and controllability. Made from high-quality stainless steel and advanced polymers, this pistol lives up to today's highest expectations while maintaining the unmatched Palmetto State Armory value. Chambered in 9x19mm, the Palmetto Dagger is fed from a supplied PMAG® 17 GL9™ (17-Round) magazine and operated by a smooth single-action striker-fired trigger mechanism. The Palmetto Dagger is feature-rich even in its standard form, yet also provides a framework for further customization, as it is highly compatible with many aftermarket offerings. The new Extreme Carry Cuts™ offer smoother edges to the rear and front of the slide to help with faster drawing without snagging the user's holster. The slide is also finished with a Flat Dark Earth Cerakote coating and RMR footprint for compatibility with RMR-style reflex sights. A black cover plate is also included.\n The PSA Full Size - S Dagger offers the ergonomics of a full-size frame while utilizing a compact slide. Our Full Size - S Dagger is compatible with all of our Dagger Compact slides and components.\n Ships in Palmetto State Armory Soft Pistol Case. \n Additional Features:\n Ergonomic Grip Shape\n Extreme Carry Cuts™ on Slide\n Aggressive Grip Texturing\n Striker Fired\n Flat Faced Trigger\n Striker Block Safety and Trigger Safety\n Ameriglo Lower Co-Witness Sights (These are not night sights)\n  Flat Dark Earth Cerakote Slide \n Black DLC Threaded Barrel\n 17rd Magazine (Ships With 10)\n Pistol Case"
   },
   {
+    "url": "https://palmettostatearmory.com/psa-sabre-dagger-full-size-s-9mm-pistol-fluted-barrel-w-mag-extensions-m81-woodland-camo.html",
+    "title": "PSA Sabre Dagger Full Size - S 9mm Pistol, Spiral Fluted Barrel, W/Mag Extensions, M81 Woodland Camo",
+    "price": 629.99,
+    "original_product_image_url": "https://palmettostatearmory.com/media/catalog/product/cache/7af8331bf1196ca28793bd1e8f6ecc7b/d/g/dg02-51655152390_42224_1_1_.jpg",
+    "product_details": {
+      "model": "Palmetto Sabre Dagger Full Size - S",
+      "caliber": "9mm",
+      "action": "Striker Fired",
+      "overall_length": "7.15\"",
+      "overall_width": "1.28\"",
+      "overall_height": "5.38\" (Without Mag)",
+      "barrel_length": "3.9\"",
+      "barrel_material": "Stainless Steel, Spiral Fluted",
+      "barrel_finish": "Black Nitride",
+      "twist_rate": "SAAMI Spec 1:10",
+      "slide_material": "Stainless Steel",
+      "slide_finish": "Cerakote, Black",
+      "optics_mount": "RMR, Cover Plate Included",
+      "frame": "Polymer, Cerakoted M81 Woodland Camo, Laser Stippled",
+      "magwell": "Sabre Full Size – S",
+      "trigger": "Aluminum Flat Face",
+      "ejector": "Gen 4 style for improved ejection",
+      "front_sight": "Co Witness Sight (Not A Night Sight)",
+      "rear_sight": "Co Witness Sight (Not A Night Sight)",
+      "safety": "Striker Block Safety & Trigger Safety",
+      "magazine": "Comes with 2 17rd Magazines with installed +5 extensions (Black)"
+    },
+    "features": "Introducing the Palmetto State Armory Sabre Dagger Full Size - S. Offering the ergonomics of a full-size frame while utilizing a compact slide, this powerhouse in 9mm is designed and built with many of the custom additions enthusiasts prefer, now directly from PSA! The professionally laser-stippled and cerakoted polymer frame includes an installed magwell that ensures comfortable handling and grip while standing out from the crowd. The custom Sabre Dagger stainless steel slide with matching Sabre back plate and barrel, guarantees smooth cycling and performance with its aggressive serrations providing optimal grip when racking the slide. All Sabre Dagger pistols are built with our new aluminum flat face trigger shoe for improved ergonomics and style and include a Gen-4 style ejector, providing improved performance and ejection.\n This Sabre Dagger Full Size - S pistol comes with a M81 Woodland Camo, laser-stippled frame, Black cerakoted Sabre Dagger slide, spiral fluted Nitride barrel and matching back plate with Sabre logo. This pistol ships with 2 Magpul 17 round with installed +5 Black Sabre extensions and a custom Sabre pistol case. Magazine extensions come with longer spring required for use (installed on mags with +5 extensions).\n Check out our full lineup of Sabre Dagger pistols today"
+  },
+  {
     "url": "https://palmettostatearmory.com/psa-sabre-dagger-full-size-s-9mm-pistol-ported-barrel-w-mag-extensions-m81-woodland-camo.html",
     "title": "PSA Sabre Dagger Full Size - S 9mm Pistol, Ported Barrel, W/Mag Extensions, M81 Woodland Camo",
     "price": 629.99,
@@ -2457,10 +2258,10 @@
     "features": "Introducing the Palmetto State Armory Sabre Dagger Full Size - S with matching ported barrel! Get back on target for quicker for faster follow up shots! Offering the ergonomics of a full-size frame while utilizing a compact slide, this powerhouse in 9mm is designed and built with many of the custom additions enthusiasts prefer, now directly from PSA! The professionally laser-stippled and cerakoted polymer frame includes an installed magwell that ensures comfortable handling and grip while standing out from the crowd. The custom Sabre Dagger stainless steel slide with matching Sabre back plate and barrel, guarantees smooth cycling and performance with its aggressive serrations providing optimal grip when racking the slide. All Sabre Dagger pistols are built with our new aluminum flat face trigger shoe for improved ergonomics and style and include a Gen-4 style ejector, providing improved performance and ejection. This Sabre Dagger Full Size - S pistol comes with a M81 Woodland Camo, laser-stippled frame, Black cerakoted Sabre Dagger slide, Ported Nitride barrel and matching back plate with Sabre logo. This pistol ships with 2 Magpul 17 round with installed +5 Black Sabre extensions and a custom Sabre pistol case. Magazine extensions come with longer spring required for use (installed on mags with +5 extensions)."
   },
   {
-    "url": "https://palmettostatearmory.com/psa-sabre-dagger-full-size-s-9mm-pistol-tin-threaded-barrel-w-mag-extensions-m81-desert-camo.html",
-    "title": "PSA Sabre Dagger Full Size - S 9mm Pistol, Tin-Threaded Barrel, W/Mag Extensions, M81 Desert Camo",
+    "url": "https://palmettostatearmory.com/psa-sabre-dagger-full-size-s-9mm-pistol-threaded-barrel-w-mag-extensions-m81-woodland-camo.html",
+    "title": "PSA Sabre Dagger Full Size - S 9mm Pistol, Threaded Barrel, W/Mag extensions, M81 Woodland Camo",
     "price": 629.99,
-    "original_product_image_url": "https://palmettostatearmory.com/media/catalog/product/cache/7af8331bf1196ca28793bd1e8f6ecc7b/d/g/dg02-51655152120_81224_1.jpg",
+    "original_product_image_url": "https://palmettostatearmory.com/media/catalog/product/cache/7af8331bf1196ca28793bd1e8f6ecc7b/d/g/dg02-51655152121_081224_1.jpg",
     "product_details": {
       "model": "Palmetto Sabre Dagger Full Size - S",
       "caliber": "9mm",
@@ -2470,6 +2271,36 @@
       "overall_height": "5.38\" (Without Mag)",
       "barrel_length": "4.5\" Threaded 1/2x28 with cap",
       "barrel_material": "Stainless Steel",
+      "barrel_finish": "Black Nitride",
+      "twist_rate": "SAAMI Spec 1:10",
+      "slide_material": "Stainless Steel",
+      "slide_finish": "Cerakote, Black",
+      "optics_mount": "RMR, Cover Plate Included",
+      "frame": "Polymer, Cerakoted M81 Woodland Camo, Laser Stippled",
+      "magwell": "Sabre Full Size – S",
+      "trigger": "Aluminum Flat Face",
+      "ejector": "Gen 4 style for improved ejection",
+      "front_sight": "Co Witness Sight (Not A Night Sight)",
+      "rear_sight": "Co Witness Sight (Not A Night Sight)",
+      "safety": "Striker Block Safety & Trigger Safety",
+      "magazine": "Comes with 2 17rd Magazines with installed +5 extensions (Black)"
+    },
+    "features": "Introducing the Palmetto State Armory Sabre Dagger Full Size - S. Offering the ergonomics of a full-size frame while utilizing a compact slide, this powerhouse in 9mm is designed and built with many of the custom additions enthusiasts prefer, now directly from PSA! The professionally laser-stippled and cerakoted polymer frame includes an installed magwell that ensures comfortable handling and grip while standing out from the crowd. The custom Sabre Dagger stainless steel slide with matching Sabre back plate and barrel, guarantees smooth cycling and performance with its aggressive serrations providing optimal grip when racking the slide. All Sabre Dagger pistols are built with our new aluminum flat face trigger shoe for improved ergonomics and style and include a Gen-4 style ejector, providing improved performance and ejection.\n This Sabre Dagger Full Size - S pistol comes with a M81 Woodland Camo, laser-stippled frame, Black cerakoted Sabre Dagger slide, threaded Nitride barrel and matching back plate with Sabre logo. This pistol ships with 2 Magpul 17 round with installed +5 Black Sabre extensions and a custom Sabre pistol case. Magazine extensions come with longer spring required for use (installed on mags with +5 extensions)."
+  },
+  {
+    "url": "https://palmettostatearmory.com/psa-sabre-dagger-full-size-s-9mm-pistol-tin-fluted-barrel-w-mag-extensions-m81-desert-camo.html",
+    "title": "PSA Sabre Dagger Full Size - S 9mm Pistol, TiN Spiral Fluted Barrel, W/Mag Extensions, M81 Desert Camo",
+    "price": 629.99,
+    "original_product_image_url": "https://palmettostatearmory.com/media/catalog/product/cache/7af8331bf1196ca28793bd1e8f6ecc7b/d/g/dg02-51655152389_42224_1_1_.jpg",
+    "product_details": {
+      "model": "Palmetto Sabre Dagger Full Size - S",
+      "caliber": "9mm",
+      "action": "Striker Fired",
+      "overall_length": "7.15\"",
+      "overall_width": "1.28\"",
+      "overall_height": "5.38\" (Without Mag)",
+      "barrel_length": "3.9\"",
+      "barrel_material": "Stainless Steel, Spiral Fluted",
       "barrel_finish": "Gold TiN",
       "twist_rate": "SAAMI Spec 1:10",
       "slide_material": "Stainless Steel",
@@ -2484,6 +2315,66 @@
       "safety": "Striker Block Safety & Trigger Safety",
       "magazine": "Comes with 2 17rd Magazines with installed +5 extensions (Black)"
     },
-    "features": "Introducing the Palmetto State Armory Sabre Dagger Full Size - S. Offering the ergonomics of a full-size frame while utilizing a compact slide, this powerhouse in 9mm is designed and built with many of the custom additions enthusiasts prefer, now directly from PSA! The professionally laser-stippled and cerakoted polymer frame includes an installed magwell that ensures comfortable handling and grip while standing out from the crowd. The custom Sabre Dagger stainless steel slide with matching Sabre back plate and barrel, guarantees smooth cycling and performance with its aggressive serrations providing optimal grip when racking the slide. All Sabre Dagger pistols are built with our new aluminum flat face trigger shoe for improved ergonomics and style and include a Gen-4 style ejector, providing improved performance and ejection.\n This Sabre Dagger Full Size - S pistol comes with a M81 Desert Camo laser-stippled frame, Black cerakoted Sabre Dagger slide, threaded Gold TiN barrel and matching back plate with Sabre logo. This pistol ships with 2 Magpul 17 round with installed +5 Black Sabre extensions and a custom Sabre pistol case. Magazine extensions come with longer spring required for use (installed on mags with +5 extensions).\n Check out our full lineup of Sabre Dagger pistols today"
+    "features": "Introducing the Palmetto State Armory Sabre Dagger Full Size - S. Offering the ergonomics of a full-size frame while utilizing a compact slide, this powerhouse in 9mm is designed and built with many of the custom additions enthusiasts prefer, now directly from PSA! The professionally laser-stippled and cerakoted polymer frame includes an installed magwell that ensures comfortable handling and grip while standing out from the crowd. The custom Sabre Dagger stainless steel slide with matching Sabre back plate and barrel, guarantees smooth cycling and performance with its aggressive serrations providing optimal grip when racking the slide. All Sabre Dagger pistols are built with our new aluminum flat face trigger shoe for improved ergonomics and style and include a Gen-4 style ejector, providing improved performance and ejection.\n This Sabre Dagger Full Size - S pistol comes with a M81 Desert Camo laser-stippled frame, Black cerakoted Sabre Dagger slide, spiral fluted Gold TiN barrel and matching back plate with Sabre logo. This pistol ships with 2 Magpul 17 round with installed +5 Black Sabre extensions and a custom Sabre pistol case. Magazine extensions come with longer spring required for use (installed on mags with +5 extensions).\n Check out our full lineup of Sabre Dagger pistols today"
+  },
+  {
+    "url": "https://palmettostatearmory.com/psa-sabre-dagger-micro-9mm-pistol-w-mag-extensions-black.html",
+    "title": "PSA Sabre Dagger Micro 9mm Pistol, w/ Mag Extensions, Black",
+    "price": 599.99,
+    "original_product_image_url": "https://palmettostatearmory.com/media/catalog/product/cache/7af8331bf1196ca28793bd1e8f6ecc7b/d/m/dm02-51655197960_92625_1.jpg",
+    "product_details": {
+      "model": "Palmetto Sabre Micro Dagger",
+      "caliber": "9mm",
+      "action": "Striker Fired",
+      "weight": "16.8oz (unloaded)",
+      "overall_length": "6.5\"",
+      "overall_width": "1.1\"",
+      "overall_height": "4.9\" (Without Mag)",
+      "barrel_length": "3.41\"",
+      "barrel_material": "Stainless Steel",
+      "barrel_finish": "Black Nitride",
+      "twist_rate": "SAAMI Spec 1:10",
+      "slide_material": "Stainless Steel",
+      "slide_finish": "Cerakote, Black",
+      "frame": "Polymer, Laser Stippled",
+      "magwell": "Sabre Micro, Black",
+      "trigger": "Aluminum Flat-Faced",
+      "front_sight": "White Dot",
+      "rear_sight": "White Two Dot",
+      "safety": "Striker Block Safety & Trigger Safety",
+      "magazine": "Comes with Two (2) 15rd Mags w/+2 Extension Installed",
+      "optics_mount": "Shield RMSc Cut, Cover Plate Included"
+    },
+    "features": "The Palmetto State Armory Sabre Micro Dagger pistol combines micro-compact convenience with full-size performance, making it an ideal choice for concealed carry. Built on PSA’s proven Micro Dagger platform, this upgraded model features a Sabre Micro Slide and Barrel with Sabre logo, Sabre aluminum flat-faced trigger shoe for added precision, along with an enhanced frame texture that delivers a secure grip and confident handling in any condition.\n Engineered for versatility, the Sabre Micro Dagger comes fitted with a Sabre Micro Mag Well and 2 magazines with Sabre Micro +2 Mag Extensions installed, boosting capacity to an impressive 17 rounds of 9mm in a slim, easily concealable profile. Aggressive slide serrations, crisp trigger pull, and premium Sabre styling ensure smooth operation and accuracy whether at the range, in competition, or on daily carry duty.\n Combining micro-compact size, extended capacity, and premium Sabre upgrades, the PSA Sabre Micro Dagger sets a new standard for concealed carry 9mm pistols. Rugged, reliable, and designed for everyday defense, this pistol delivers maximum performance in a Micro-package. Add a Sabre Micro to your collection today!"
+  },
+  {
+    "url": "https://palmettostatearmory.com/psa-sabre-dagger-micro-9mm-pistol-w-mag-extensions-m81-desert-camo.html",
+    "title": "PSA Sabre Dagger Micro 9mm Pistol, w/ Mag Extensions, M81 Desert Camo",
+    "price": 629.99,
+    "original_product_image_url": "https://palmettostatearmory.com/media/catalog/product/cache/7af8331bf1196ca28793bd1e8f6ecc7b/d/m/dm02-51655197976_92625_1.jpg",
+    "product_details": {
+      "model": "Palmetto Sabre Micro Dagger",
+      "caliber": "9mm",
+      "action": "Striker Fired",
+      "weight": "16.8oz (unloaded)",
+      "overall_length": "6.5\"",
+      "overall_width": "1.1\"",
+      "overall_height": "4.9\" (Without Mag)",
+      "barrel_length": "3.41\"",
+      "barrel_material": "Stainless Steel",
+      "barrel_finish": "Black Nitride",
+      "twist_rate": "SAAMI Spec 1:10",
+      "slide_material": "Stainless Steel",
+      "slide_finish": "Cerakote, Black",
+      "frame": "Polymer, Laser Stippled, M81 Desert",
+      "magwell": "Sabre Micro, Black",
+      "trigger": "Aluminum Flat-Faced",
+      "front_sight": "White Dot",
+      "rear_sight": "White Two Dot",
+      "safety": "Striker Block Safety & Trigger Safety",
+      "magazine": "Comes with Two (2) 15rd Mags w/+2 Extension Installed",
+      "optics_mount": "Shield RMSc Cut, Cover Plate Included"
+    },
+    "features": "The Palmetto State Armory Sabre Micro Dagger pistol combines micro-compact convenience with full-size performance, making it an ideal choice for concealed carry. Built on PSA’s proven Micro Dagger platform, this upgraded model features a Sabre Micro Slide and Barrel with Sabre logo, Sabre aluminum flat-faced trigger shoe for added precision, along with an enhanced frame texture that delivers a secure grip and confident handling in any condition.\n Engineered for versatility, the Sabre Micro Dagger comes fitted with a Sabre Micro Mag Well and 2 magazines with Sabre Micro +2 Mag Extensions installed, boosting capacity to an impressive 17 rounds of 9mm in a slim, easily concealable profile. Aggressive slide serrations, crisp trigger pull, and premium Sabre styling ensure smooth operation and accuracy whether at the range, in competition, or on daily carry duty.\n Combining micro-compact size, extended capacity, and premium Sabre upgrades, the PSA Sabre Micro Dagger sets a new standard for concealed carry 9mm pistols. Rugged, reliable, and designed for everyday defense, this pistol delivers maximum performance in a Micro-package. Add a Sabre Micro to your collection today!"
   }
 ]
