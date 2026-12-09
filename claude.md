@@ -2,8 +2,6 @@ This is a TypeScript project.  All scripts can be executed by node.  The current
 
 Use pnpm instead of npm.
 
-Here's my prettier config: {"semi": false, "useTabs": true, "singleQuote": true}
-
 Do not write comments explaining what the code is going to do.
 
 Use snake_case for function and variable names, PascalCase for type names.
@@ -49,7 +47,3 @@ All scripts are executable with `node <script>.ts` thanks to Node's built-in Typ
 2. Run `pnpm run validate_products` to verify data integrity and ensure nothing broke
 
 This is critical to ensure that parser changes work correctly and don't break the data pipeline.
-
-## Dependencies
-- puppeteer - For web scraping
-- Standard Node.js fs/path modules for file operations
